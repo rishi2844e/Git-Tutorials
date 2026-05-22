@@ -1,3 +1,30 @@
-git init                    --> initialises the git repository.
-git add .                   --> stages the file for commit.
-git commit -m "message"     --> commits the changes.
+git init                                                    --> initialises the git repository.
+git status                                                  --> shows the status of files.
+
+git add .                                                   --> stages new and modifies files, except deleted ones
+git add -A                                                  --> stages all the files
+git add -u                                                  --> stages modifies and deleted, except new ones
+git reset                                                   --> unstage the files.
+
+git commit -m "message"                                     --> commits the changes.
+git checkout .                                              --> reverts back to last commit
+
+git push -u origin branch_name (main)                       --> pushes all the changes to remote system in name of branch_name.
+git pull origin branch_name                                 --> pulls all the changes from remote system in name of branch_name.
+
+git clone url                                               --> clones the repository into local system (in a folder with name of repository)
+git clone url .                                             --> clone all the files from repository into local system (all files into working directory)
+
+git branch branch_name                                      --> To create a new branch with given branch_name
+git checkout branch_name                                    --> To switch to a exisiting branch with given branch_name
+git merge branch_name                                       --> Merges the current branch with given branch_name
+git branch -d branch_name                                   --> deletes the branch from local system
+git push --delete branch_name                               --> deletes the branch from remote system
+git branch -m current_branch_name new_branch_name           --> changes the branch name from current_branch_name to new_branch_name
+
+GIT DIFF :-> 
+    git diff                                                --> shows all the changes done in every file.
+    git diff file_name                                      --> shows all the changes done in file_name.
+    git diff --staged                                       --> shows all the changes in staged files. 
+
+.gitignore                                                  --> This files containes all the file_name that are meant to be ignored
