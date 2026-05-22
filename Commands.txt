@@ -1,1 +1,3 @@
-git init --> initialises the git repository
+git init                    --> initialises the git repository.
+git add .                   --> stages the file for commit.
+git commit -m "message"     --> commits the changes.
